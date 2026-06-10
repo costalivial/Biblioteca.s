@@ -1,0 +1,125 @@
+   * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family:Garamond;
+   }
+    
+    body {
+        background:  #4b8163;
+        color: #035f0cfb;
+        padding: 40px 20px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+    
+    /* Menu simples para navegar entre os arquivos locais */
+    .nav-menu {
+        display: flex;
+        gap: 10px;
+        margin-bottom: 10px;
+        width: 100%;
+        max-width: 600px;
+    }
+    
+    .nav-menu a {
+        flex: 1;
+        padding: 12px;
+        background:  #01511dfb;
+        color: #ffffff;
+        text-decoration: none;
+        text-align: center;
+        border-radius: 8px;
+        font-weight: 600;
+        transition: all 0.2s;
+    }
+    
+    
+    .nav-menu a:hover {
+        color:#609e7c;
+        transform: scale(1.1);
+    }
+    
+    .nav-menu a.active {
+        background-color: #01511dfb;
+        color: white;
+    }
+    
+    /* Container Principal */
+    .container {
+        background-color: white;
+        padding: 30px;
+        border-radius: 12px;
+        box-shadow: 0 4px 12px rgb(67, 145, 76);
+        width: 100%;
+        max-width: 600px;
+    }
+    
+    h2 {
+        margin-bottom: 20px;
+        color: #01511dfb;
+        font-size: 24px;
+        border-bottom: 2px solid #f0f2f5;
+        padding-bottom: 10px;
+    }
+    
+    .form-group {
+        margin-bottom: 15px;
+    }
+    
+    .form-row {
+        display: flex;
+        gap: 15px;
+    }
+    
+    .form-row .form-group {
+        flex: 1;
+    }
+    
+    label {
+        display: block;
+        margin-bottom: 6px;
+        font-weight: 600;
+        font-size: 14px;
+    }
+    
+    input, select {
+        width: 100%;
+        padding: 10px;
+        border: 1px solid #ccc;
+        border-radius: 6px;
+        font-size: 15px;
+        outline: none;
+        transition: border-color 0.2s;
+    }
+    
+    input:focus, select:focus {
+        border-color:  #01511dfb;
+    }
+    
+    button.btn-submit {
+        width: 100%;
+        padding: 12px;
+        background-color:  #01511dfb;
+        color: white;
+        border: none;
+        border-radius: 6px;
+        font-size: 16px;
+        font-weight: bold;
+        cursor: pointer;
+        transition: background-color 0.2s;
+        margin-top: 10px;
+    }
+    
+    button.btn-submit:hover {
+        background-color:  #01511dfb;
+    }
+    
+    hr {
+        border: 0;
+        height: 1px;
+        background: #ddd;
+        margin: 20px 0;
+    }

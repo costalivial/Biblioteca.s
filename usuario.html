@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastrar Usuário</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="nav-menu">
+        <a href="usuario.html" class="active">Cadastrar Usuário</a>
+        <a href="livro.html">Cadastrar Livros</a>
+    </div>
+
+    <div class="container">
+        <h2>Cadastrar no Luny</h2>
+        <form id="form-usuario">
+            
+            <div class="form-group">
+                <label for="cad-nome">Nome Completo</label>
+                <input type="text" id="cad-nome" placeholder="Digite seu nome" required>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="cad-telefone">Telefone</label>
+                    <input type="tel" id="cad-telefone" placeholder="(00) 00000-0000" maxlength="15" required>
+                </div>
+                <div class="form-group">
+                    <label for="cad-nascimento">Data de Nascimento</label>
+                    <input type="date" id="cad-nascimento" required>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="cad-cpf">CPF</label>
+                <input type="text" id="cad-cpf" placeholder="000.000.000-00" maxlength="14" required>
+            </div>
+
+            <hr>
+
+            <div class="form-row">
+                <div class="form-group" style="flex: 2;">
+                    <label for="end-rua">Rua / Logradouro</label>
+                    <input type="text" id="end-rua" placeholder="Av. Paulista" required>
+                </div>
+                <div class="form-group" style="flex: 1;">
+                    <label for="end-numero">Número</label>
+                    <input type="text" id="end-numero" placeholder="123" required>
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="end-bairro">Bairro</label>
+                    <input type="text" id="end-bairro" placeholder="Centro" required>
+                </div>
+                <div class="form-group">
+                    <label for="end-cep">CEP</label>
+                    <input type="text" id="end-cep" placeholder="00000-000" maxlength="9" required>
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group" style="flex: 2;">
+                    <label for="end-cidade">Cidade</label>
+                    <input type="text" id="end-cidade" placeholder="São Paulo" required>
+                </div>
+                <div class="form-group" style="flex: 1;">
+                    <label for="end-estado">Estado</label>
+                    <select id="end-estado" required>
+                        <option value="">Selecione</option>
+                        <option value="AC">AC</option><option value="AL">AL</option><option value="AP">AP</option>
+                        <option value="AM">AM</option><option value="BA">BA</option><option value="CE">CE</option>
+                        <option value="DF">DF</option><option value="ES">ES</option><option value="GO">GO</option>
+                        <option value="MA">MA</option><option value="MT">MT</option><option value="MS">MS</option>
+                        <option value="MG">MG</option><option value="PA">PA</option><option value="PB">PB</option>
+                        <option value="PR">PR</option><option value="PE">PE</option><option value="PI">PI</option>
+                        <option value="RJ">RJ</option><option value="RN">RN</option><option value="RS">RS</option>
+                        <option value="RO">RO</option><option value="RR">RR</option><option value="SC">SC</option>
+                        <option value="SP">SP</option><option value="SE">SE</option><option value="TO">TO</option>
+                    </select>
+                </div>
+            </div>
+
+            <button type="submit" class="btn-submit">Salvar Cadastro</button>
+           
+        </form>
+        <footer class="login-footer">
+            <p>Ja tem conta? <a href="login.html">Login</a>.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
