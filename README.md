@@ -3,18 +3,6 @@
 > Sistema web simples e intuitivo para cadastro de usuários e gerenciamento de acervo de livros.
 
 ---
-
-## 📋 Índice
-
-- [Sobre o Projeto](#-sobre-o-projeto)
-- [Páginas do Sistema](#-páginas-do-sistema)
-- [Funcionalidades e Diferenciais](#-funcionalidades-e-diferenciais)
-- [Tecnologias Utilizadas](#-tecnologias-utilizadas)
-- [Como Executar o Projeto](#-como-executar-o-projeto)
-- [Estrutura de Arquivos](#-estrutura-de-arquivos)
-
----
-
 ## 💻 Sobre o Projeto
 
 O **Luny Biblioteca** é um sistema de gerenciamento focado em bibliotecas. Ele permite o fluxo completo desde o cadastro de um novo leitor (com validações de endereço e documentos), o processo de login no sistema, até a catalogação de novos livros para o acervo.
